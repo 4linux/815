@@ -46,7 +46,7 @@
         mode: '0644'
 
     - name: Configurando authorized keys do usuário
-      ansible.posix.authorized_key:
+      authorized_key:
         user: sysadmin
         state: present
         key: "{{ lookup('file', '/vagrant/files/keys/id_rsa.pub') }}"
